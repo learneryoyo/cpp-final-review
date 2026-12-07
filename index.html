@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>高程刷题 · C++ 期末真题</title>
+<meta name="description" content="武汉大学 C++ 高级语言程序设计期末真题刷题站：整卷练习、自动判分、错题本、学习统计。">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">C++</div>
+      <div class="brand-text"><b>高程刷题</b><span>高级语言程序设计</span></div>
+    </div>
+
+    <nav class="nav">
+      <button class="nav-item active" data-act="nav" data-route="papers">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 5h16M4 12h16M4 19h10"/></svg>
+        题库
+      </button>
+      <button class="nav-item" data-act="nav" data-route="know">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        知识框架
+      </button>
+      <button class="nav-item" data-act="nav" data-route="project">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12.5 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg>
+        大作业
+      </button>
+      <button class="nav-item" data-act="nav" data-route="wrong">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v5M12 17h.01"/><path d="M10.3 3.9 2.4 17a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+        错题本 <span class="count"></span>
+      </button>
+      <button class="nav-item" data-act="nav" data-route="fav">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 3 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.8 6.2 20.9l1.1-6.5L2.6 9.8l6.5-.9Z"/></svg>
+        收藏 <span class="count"></span>
+      </button>
+      <button class="nav-item" data-act="nav" data-route="stats">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+        统计
+      </button>
+    </nav>
+
+    <div class="nav-sep"></div>
+    <div class="nav-label">数据</div>
+    <div class="sidebar-foot">
+      <button class="side-btn" onclick="exportData()">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16"/></svg>
+        导出进度
+      </button>
+      <label class="side-btn" style="cursor:pointer">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21V9m0 0 4 4m-4-4-4 4M4 3h16"/></svg>
+        导入进度
+        <input type="file" accept="application/json" style="display:none" onchange="importData(this)">
+      </label>
+      <button class="side-btn" onclick="resetData()">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></svg>
+        清空记录
+      </button>
+    </div>
+  </aside>
+
+  <main class="main" id="app"></main>
+</div>
+
+<script src="data/papers.js"></script>
+<script src="data/know.js"></script>
+<script src="data/know2.js"></script>
+<script src="data/know3.js"></script>
+<script src="data/know4.js"></script>
+<script src="data/proj.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
